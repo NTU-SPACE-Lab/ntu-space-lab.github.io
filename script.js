@@ -49,6 +49,9 @@ window.addEventListener(
   },
   { passive: true },
 );
+document.querySelectorAll(".news-item").forEach((item) => {
+  item.addEventListener("toggle", updateScrollState);
+});
 updateScrollState();
 
 const revealObserver = new IntersectionObserver(

@@ -114,9 +114,9 @@
       href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=20261224-news-papers" />
     <link rel="stylesheet" href="space-intro.css" />
-    <script src="script.js" defer></script>
+    <script src="script.js?v=20261224-news-events" defer></script>
   </head>
   <body data-page="home">
     <div class="space-intro" data-space-intro role="dialog" aria-modal="true" aria-label="From Earth to NTU Electrical and Electronic Engineering">
@@ -383,23 +383,61 @@
           </a>
         </header>
 
-        <a class="home-highlight" href="news.html" data-reveal>
-          <p class="home-highlight-meta">
-            <span>01</span>
-            <span>Lab update</span>
-          </p>
-          <div class="home-highlight-copy">
-            <h3>SPACE Lab is taking shape at NTU EEE.</h3>
-          </div>
-          <p class="home-highlight-note">
-            Publications, open-source releases, and lab updates will be shared here.
-          </p>
-          <span class="home-highlight-mark" aria-hidden="true">
-            <svg viewBox="0 0 24 24">
-              <path d="M5 12h13M13 7l5 5-5 5" />
-            </svg>
-          </span>
-        </a>
+        <div class="news-list" data-reveal>
+          <details class="news-item">
+            <summary>
+              <time datetime="2026-12">Dec 2026</time>
+              <span>Two papers accepted by ICLR 2027</span>
+            </summary>
+            <ul class="news-papers">
+              <li><a href="https://arxiv.org/abs/2609.32862" target="_blank" rel="noopener noreferrer">RoboFoundry: System-as-Policy Evolution for Self-Learning Embodied Agents</a></li>
+              <li><a href="https://arxiv.org/abs/2611.02540" target="_blank" rel="noopener noreferrer">PixelBench: Can LLMs Understand and Generate Images Pixel by Pixel?</a></li>
+            </ul>
+          </details>
+          <details class="news-item">
+            <summary>
+              <time datetime="2026-11">Nov 2026</time>
+              <span>Wanhua Li selected for the AAAI&#8209;27 New Faculty Highlights Program</span>
+            </summary>
+            <p>
+              At AAAI-27, Wanhua Li will discuss LangSplat in his invited talk,
+              <a href="https://aaai.org/conference/aaai/aaai-27/new-faculty-highlights/" target="_blank" rel="noreferrer">Towards Language-Empowered Spatial Intelligence for Interactive 3D Worlds</a>.
+            </p>
+          </details>
+          <details class="news-item">
+            <summary>
+              <time datetime="2026-09">Sep 2026</time>
+              <span>One paper accepted by NeurIPS 2026</span>
+            </summary>
+            <ul class="news-papers">
+              <li><a href="https://arxiv.org/abs/2605.08354" target="_blank" rel="noopener noreferrer">Auto-Rubric as Reward: From Implicit Preferences to Explicit Multimodal Generative Criteria</a></li>
+            </ul>
+          </details>
+          <details class="news-item">
+            <summary>
+              <time datetime="2026-08">Aug 2026</time>
+              <span>SPACE Lab hosts EIR&nbsp;2026 at NTU&nbsp;Singapore</span>
+            </summary>
+            <p>
+              From 5 to 7 August, the
+              <a href="https://www.eir2026.org/" target="_blank" rel="noreferrer">International Conference on Embodied Intelligence &amp; Robotics</a>
+              brought together researchers in embodied AI, robotics, computer vision, and machine learning.
+            </p>
+          </details>
+          <details class="news-item">
+            <summary>
+              <time datetime="2026-07">Jul 2026</time>
+              <span>WorldFoundry is now open source</span>
+            </summary>
+            <p>
+              SPACE Lab released
+              <a href="https://openenvision.github.io/WorldFoundry/" target="_blank" rel="noreferrer">WorldFoundry</a>
+              so researchers can run, inspect, and evaluate world models in one reproducible workflow.
+              The code is available on
+              <a href="https://github.com/OpenEnvision/WorldFoundry" target="_blank" rel="noreferrer">GitHub</a>.
+            </p>
+          </details>
+        </div>
       </section>
 
     </main>

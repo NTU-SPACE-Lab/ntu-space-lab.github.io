@@ -44,8 +44,8 @@
       href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20260822-news-v2" />
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261224-news-papers" />
+    <script src="script.js?v=20261224-news-events" defer></script>
   </head>
   <body data-page="news">
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -121,28 +121,69 @@
 
     <main class="subpage-main" id="main-content">
       <section class="news section-shell" aria-labelledby="news-title">
-        <div class="section-index" aria-hidden="true">03 / NEWS</div>
+        <h1 id="news-title" data-reveal>News</h1>
+        <div class="news-list" data-reveal>
+          <details class="news-item">
+            <summary>
+              <time datetime="2026-12">Dec 2026</time>
+              <span>Two papers accepted by ICLR 2027</span>
+            </summary>
+            <ul class="news-papers">
+              <li><a href="https://arxiv.org/abs/2609.32862" target="_blank" rel="noopener noreferrer">RoboFoundry: System-as-Policy Evolution for Self-Learning Embodied Agents</a></li>
+              <li><a href="https://arxiv.org/abs/2611.02540" target="_blank" rel="noopener noreferrer">PixelBench: Can LLMs Understand and Generate Images Pixel by Pixel?</a></li>
+            </ul>
+          </details>
+          <details class="news-item">
+            <summary>
+              <time datetime="2026-11">Nov 2026</time>
+              <span>Wanhua Li selected for the AAAI&#8209;27 New Faculty Highlights Program</span>
+            </summary>
+            <p>
+              At AAAI-27, Wanhua Li will discuss LangSplat in his invited talk,
+              <a href="https://aaai.org/conference/aaai/aaai-27/new-faculty-highlights/" target="_blank" rel="noreferrer">Towards Language-Empowered Spatial Intelligence for Interactive 3D Worlds</a>.
+            </p>
+          </details>
+          <details class="news-item">
+            <summary>
+              <time datetime="2026-09">Sep 2026</time>
+              <span>One paper accepted by NeurIPS 2026</span>
+            </summary>
+            <ul class="news-papers">
+              <li><a href="https://arxiv.org/abs/2605.08354" target="_blank" rel="noopener noreferrer">Auto-Rubric as Reward: From Implicit Preferences to Explicit Multimodal Generative Criteria</a></li>
+            </ul>
+          </details>
+          <details class="news-item">
+            <summary>
+              <time datetime="2026-08">Aug 2026</time>
+              <span>SPACE Lab hosts EIR&nbsp;2026 at NTU&nbsp;Singapore</span>
+            </summary>
+            <p>
+              From 5 to 7 August, the
+              <a href="https://www.eir2026.org/" target="_blank" rel="noreferrer">International Conference on Embodied Intelligence &amp; Robotics</a>
+              brought together researchers in embodied AI, robotics, computer vision, and machine learning.
+            </p>
+          </details>
+          <details class="news-item">
+            <summary>
+              <time datetime="2026-07">Jul 2026</time>
+              <span>WorldFoundry is now open source</span>
+            </summary>
+            <p>
+              SPACE Lab released
+              <a href="https://openenvision.github.io/WorldFoundry/" target="_blank" rel="noreferrer">WorldFoundry</a>
+              so researchers can run, inspect, and evaluate world models in one reproducible workflow.
+              The code is available on
+              <a href="https://github.com/OpenEnvision/WorldFoundry" target="_blank" rel="noreferrer">GitHub</a>.
+            </p>
+          </details>
+        </div>
+      </section>
 
-        <header class="news-heading" data-reveal>
-          <h1 id="news-title">News &amp; Highlights</h1>
-          <p>Key updates from SPACE Lab at NTU.</p>
-        </header>
-
-        <div class="news-grid">
-          <article class="news-story" data-reveal>
-            <header class="news-story-meta">
-              <strong>01</strong>
-              <time datetime="2026-08">08 / 2026</time>
-              <span>Conference</span>
-            </header>
-
-            <a
-              class="news-story-media"
-              href="https://www.eir2026.org/"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="Visit the EIR 2026 conference website"
-            >
+      <section class="events section-shell" id="events" aria-labelledby="events-title">
+        <h2 id="events-title" data-reveal>Events</h2>
+        <div class="event-grid">
+          <article class="event" data-reveal>
+            <a class="event-media" href="https://www.eir2026.org/" target="_blank" rel="noreferrer">
               <img
                 src="assets/images/news/eir-2026-site.jpg"
                 alt="EIR 2026 conference website"
@@ -151,40 +192,21 @@
                 decoding="async"
               />
             </a>
-
-            <div class="news-story-copy">
-              <h2>International Conference on Embodied Intelligence &amp; Robotics</h2>
-              <p class="news-story-accent">EIR 2026</p>
-              <p class="news-story-summary">
-                SPACE Lab hosted EIR 2026 at NTU Singapore from 5–7 August
-                2026, bringing together researchers across embodied AI,
-                robotics, vision, and learning.
-              </p>
-              <div class="news-story-actions">
-                <a href="https://www.eir2026.org/" target="_blank" rel="noreferrer">
-                  <span>Visit EIR 2026</span>
-                  <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M5 19 19 5M8 5h11v11" />
-                  </svg>
-                </a>
-              </div>
+            <p class="event-meta">
+              <span>Conference</span>
+              <time datetime="2026-08-05">5–7 Aug 2026</time>
+            </p>
+            <h3>EIR 2026</h3>
+            <p>International Conference on Embodied Intelligence &amp; Robotics</p>
+            <div class="event-links">
+              <a href="https://www.eir2026.org/" target="_blank" rel="noreferrer">
+                Conference website <span aria-hidden="true">↗</span>
+              </a>
             </div>
           </article>
 
-          <article class="news-story" data-reveal>
-            <header class="news-story-meta">
-              <strong>02</strong>
-              <time datetime="2026-07">07 / 2026</time>
-              <span>Open Source</span>
-            </header>
-
-            <a
-              class="news-story-media"
-              href="https://openenvision.github.io/WorldFoundry/"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="Visit the WorldFoundry project page"
-            >
+          <article class="event" data-reveal>
+            <a class="event-media" href="https://openenvision.github.io/WorldFoundry/" target="_blank" rel="noreferrer">
               <img
                 src="assets/images/news/worldfoundry-site.jpg"
                 alt="WorldFoundry project website"
@@ -193,39 +215,19 @@
                 decoding="async"
               />
             </a>
-
-            <div class="news-story-copy">
-              <h2>WorldFoundry</h2>
-              <p class="news-story-accent">
-                Unified World Model Inference &amp; Evaluation Infrastructure
-              </p>
-              <p class="news-story-summary">
-                SPACE Lab open-sourced WorldFoundry—a shared infrastructure for
-                running, inspecting, and evaluating world models in one
-                reproducible workflow.
-              </p>
-              <div class="news-story-actions">
-                <a
-                  href="https://github.com/OpenEnvision/WorldFoundry"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <span>GitHub</span>
-                  <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M5 19 19 5M8 5h11v11" />
-                  </svg>
-                </a>
-                <a
-                  href="https://openenvision.github.io/WorldFoundry/"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <span>Project Page</span>
-                  <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M5 19 19 5M8 5h11v11" />
-                  </svg>
-                </a>
-              </div>
+            <p class="event-meta">
+              <span>Open source</span>
+              <time datetime="2026-07">Jul 2026</time>
+            </p>
+            <h3>WorldFoundry</h3>
+            <p>Unified World Model Inference &amp; Evaluation Infrastructure</p>
+            <div class="event-links">
+              <a href="https://openenvision.github.io/WorldFoundry/" target="_blank" rel="noreferrer">
+                Project page <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://github.com/OpenEnvision/WorldFoundry" target="_blank" rel="noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
             </div>
           </article>
         </div>

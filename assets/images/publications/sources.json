@@ -2,6 +2,57 @@
   "description": "Official paper and project figures resized for the SPACE Lab publication list. Figure copyrights remain with their respective authors.",
   "images": [
     {
+      "id": "pixelbench",
+      "source": "https://arxiv.org/html/2611.02540v2/figures/pixel-teaser.png",
+      "page": "https://arxiv.org/abs/2611.02540",
+      "alt": "PixelBench images at several resolutions alongside a color palette and a grid of pixel indices",
+      "file": "assets/images/publications/pixelbench.webp",
+      "width": 960,
+      "height": 458,
+      "bytes": 78514,
+      "original_dimensions": [
+        5160,
+        2460
+      ],
+      "original_bytes": 531701,
+      "resolved_source": "https://arxiv.org/html/2611.02540v2/figures/pixel-teaser.png",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "worldatlas",
+      "source": "https://arxiv.org/html/2612.29238v1/teaser.png",
+      "page": "https://arxiv.org/abs/2612.29238",
+      "alt": "WorldAtlas globe surrounded by a mosaic of scenes from the world generation benchmark",
+      "file": "assets/images/publications/worldatlas.webp",
+      "width": 777,
+      "height": 324,
+      "bytes": 107518,
+      "original_dimensions": [
+        777,
+        324
+      ],
+      "original_bytes": 686777,
+      "resolved_source": "https://arxiv.org/html/2612.29238v1/teaser.png",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "worldfoundry",
+      "source": "https://arxiv.org/html/2611.10771v1/WorldFoundry_framework.png",
+      "page": "https://arxiv.org/abs/2611.10771",
+      "alt": "WorldFoundry workflow for running world models, saving outputs, and tracing benchmark scores",
+      "file": "assets/images/publications/worldfoundry.webp",
+      "width": 882,
+      "height": 640,
+      "bytes": 68206,
+      "original_dimensions": [
+        2044,
+        1484
+      ],
+      "original_bytes": 938919,
+      "resolved_source": "https://arxiv.org/html/2611.10771v1/WorldFoundry_framework.png",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
       "id": "robofoundry",
       "source": "https://arxiv.org/html/2609.32862v1/robo_teaser.png",
       "page": "https://arxiv.org/abs/2609.32862",
